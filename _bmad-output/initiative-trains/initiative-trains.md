@@ -81,5 +81,6 @@ Counter-metric for OKR-1: wrong platforms shown = 0 (owner: E02).
 - Open question: OQ-1 — Does Darwin emit a message when Euston releases a platform, and how many minutes before the boards? Owner: data spike (Sandy + Claude), before E02 starts.
 - Open question: OQ-2 — Does the NWR allocation feed carry Avanti services, how far ahead, how accurately? Owner: data spike, before E03 starts.
 - Open question: OQ-3 — Watch worker: chained Lambda runs or an on-demand container for the Kafka watch session? Owner: E02 architecture.
-- Open question: OQ-4 — One login across cormie.com apps (trains, gigbuddy, jello), or at least one shared password? Owner: Sandy, when setting up the trains login in E01.
+- Decision: 2026-12-20 — OQ-4 for E01: trains gets its own password, set by Sandy, using the gigbuddy login pattern; the apps share no secret today.
+- Parked: one login across cormie.com apps (trains, gigbuddy, jello) — a later cross-app job, outside this initiative.
 - Waits on RDM approval because: E01 needs RDM data; applied 2026-12-20, up to 3 working days. E01 foundation work does not wait.

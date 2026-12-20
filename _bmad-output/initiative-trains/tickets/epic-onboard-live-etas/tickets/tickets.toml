@@ -1,0 +1,40 @@
+# Stories of the On-board live ETAs epic, in build order. Agreed with Sandy 2026-12-20.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Sandy signs in to Trains at trains.cormie.com"
+description = "The app is deployed at trains.cormie.com, Sandy signs in on phone and laptop, and the API refuses any request without a Sandy session. Sandy sets up DNS, AWS and the password."
+verify = "On trains.cormie.com Sandy signs in with the right password; a wrong password and a session-less API call both get no data."
+covers = ["E01-REQ-01", "E01-REQ-02", "E01-REQ-03", "E01-REQ-04", "E01-REQ-05"]
+invariants = ["INV-2"]
+after = []
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Sandy finds the Avanti service Sandy is on"
+description = "Sandy enters a station and a time of day and sees only the Avanti services calling there, from RDM, with clear messages when none match or RDM is down. Sandy adds the RDM API key."
+verify = "Signed in, Sandy enters Euston and a time and sees only Avanti services; an RDM failure shows 'live data unavailable'."
+covers = ["E01-REQ-06", "E01-REQ-07", "E01-REQ-08", "E01-REQ-09"]
+invariants = ["INV-1", "INV-3", "INV-5"]
+after = [1]
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Sandy sees live ETAs for the remaining stops"
+description = "Sandy picks a service and sees each remaining calling point with its scheduled time, ETA and the update time, and the app shows that train again when Sandy reopens it the same day. Sandy checks it on a real journey."
+verify = "On a real Avanti journey Sandy picks the train and sees an ETA and update time for every remaining stop, on phone and laptop."
+covers = ["E01-REQ-10", "E01-REQ-11", "E01-REQ-12", "E01-REQ-13", "E01-REQ-14"]
+invariants = ["INV-4", "INV-7"]
+after = [2]
+hitl = true
+risk = "low"
+refine = true

@@ -61,3 +61,4 @@ Sandy picks an outbound train with three unreserved coaches, with a coach count 
 
 - Decision: 2026-12-20 — Waits on epic-onboard-live-etas for the hosted app, login and RDM service finder.
 - Open question: OQ-2 — Does the NWR allocation feed carry Avanti services, how far ahead, how accurately? Owner: data spike, before this epic starts. If not, drop this epic and consider the parked coach log.
+- Open question: RDM Live Departure Board looks only about 2 hours ahead; listing departures for a date days ahead may need a timetable feed. Owner: data spike, before E03 starts.
