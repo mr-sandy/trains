@@ -55,3 +55,4 @@ Verify: Signed in, Sandy enters Euston and a time and sees only Avanti services;
 - Sandy's step: add the RDM Live Departure Board API key to the app's secrets once RDM approves (applied 2026-12-20).
 - Waits on RDM approval because: the live check needs the RDM key; building and stub tests do not wait.
 - Assumption: Today only; finding a service on a future date belongs to E03 (see its Notes).
+- When adding React Router, scope the SPA deep-link fallback to the S3 behaviour (e.g. a CloudFront Function); distribution-wide 403/404 errorResponses were removed in 1.1 because they turned /api/* errors into 200 index.html.
