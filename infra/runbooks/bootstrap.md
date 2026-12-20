@@ -114,7 +114,7 @@ gh repo create <githubOwner>/trains --private
 git remote add origin git@github.com:<githubOwner>/trains.git
 ```
 
-The OIDC trust is `repo:<githubOwner>/trains:ref:refs/heads/main`, so the repo name
+The OIDC trust is `repo:<githubOwner>/trains:ref:refs/heads/main` (older repos) or `repo:<githubOwner>@<id>/trains@<id>:ref:refs/heads/main` (newer repos), so the repo name
 must be exactly `trains`.
 
 ## 6. Repository variables, then push

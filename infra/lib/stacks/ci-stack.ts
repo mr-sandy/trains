@@ -36,7 +36,12 @@ export class CiStack extends Stack {
             'token.actions.githubusercontent.com:aud': 'sts.amazonaws.com',
           },
           StringLike: {
-            'token.actions.githubusercontent.com:sub': `repo:${props.githubOwner}/trains:ref:refs/heads/main`,
+            // Newer repos send owner and repo IDs in the sub
+            // (repo:<owner>@<id>/trains@<id>:...); older ones send names only.
+            'token.actions.githubusercontent.com:sub': [
+              `repo:${props.githubOwner}/trains:ref:refs/heads/main`,
+              `repo:${props.githubOwner}@*/trains@*:ref:refs/heads/main`,
+            ],
           },
         },
         'sts:AssumeRoleWithWebIdentity',

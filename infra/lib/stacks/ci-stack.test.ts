@@ -31,8 +31,10 @@ describe('CiStack', () => {
             Action: 'sts:AssumeRoleWithWebIdentity',
             Condition: Match.objectLike({
               StringLike: Match.objectLike({
-                'token.actions.githubusercontent.com:sub':
+                'token.actions.githubusercontent.com:sub': [
                   'repo:sandycormie/trains:ref:refs/heads/main',
+                  'repo:sandycormie@*/trains@*:ref:refs/heads/main',
+                ],
               }),
               StringEquals: Match.objectLike({
                 'token.actions.githubusercontent.com:aud': 'sts.amazonaws.com',
