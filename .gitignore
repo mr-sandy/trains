@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Claude Code local settings (user-specific permissions)
+.claude/settings.local.json
+
+# Node / pnpm
+node_modules/
+
+# Build output
+dist/
+**/dist/
+cdk.out/
+**/cdk.out/
+
+# Local CDK context (hosted zone IDs, GitHub owner, budget email — gitignored secrets-ish)
+infra/cdk.context.json
+
+# Logs
+*.log
+
+# Env files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+
